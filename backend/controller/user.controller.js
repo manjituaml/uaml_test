@@ -313,8 +313,8 @@ export const editProfile = async (req, res) => {
     // Handle password update
     if (password && password.trim() !== "") {
       // In production, use bcrypt:
-      // const salt = await bcrypt.genSalt(10);
-      // updateData.password = await bcrypt.hash(password, salt);
+      const salt = await bcrypt.genSalt(10);
+      updateData.password = await bcrypt.hash(password, salt);
       updateData.password = password;
     }
 

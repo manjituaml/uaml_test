@@ -12,4 +12,4 @@ router.get("/getuser/:userId",isAuthentication, getUserByUserId);
 router.put("/edit/:userId",isAuthentication, editProfile);
 
 export default router;
- 
+  
